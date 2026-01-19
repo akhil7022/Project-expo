@@ -64,7 +64,7 @@ export default function Dashboard() {
   const totalProfit = trades.reduce((sum, trade) => sum + trade.profit, 0)
   const winningTrades = trades.filter(t => t.profit > 0).length
   const losingTrades = trades.filter(t => t.profit < 0).length
-  const winRate = ((winningTrades / trades.length) * 100).toFixed(1)
+  const winRate = Number(((winningTrades / trades.length) * 100).toFixed(1))
 
   const chartData = [
     { date: '2024-01-13', profit: 250 },
